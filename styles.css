@@ -1,0 +1,67 @@
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: auto;
+    font-family: "Ubuntu", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.header {
+    background-color: red;
+    grid-row: span 5;
+    font-family: "Caacupe One", sans-serif;
+    font-size: 3rem;
+    text-align: center;
+}
+
+.summary {
+    background-color: blue;
+    grid-column: span 2;
+}
+
+.education {
+    background-color: yellow;
+    grid-row: span 3;
+}
+
+.experience {
+    background-color: orange;
+    grid-row: span 5;
+}
+
+.skills {
+    background-color: green;
+}
+.awards {
+    background-color: pink;
+    grid-column-start: 2;
+}
+
+.links {
+    background-color: lightblue;
+    grid-row-start: 6;
+    grid-column-start: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-size: 2rem;
+    font-weight: 500;
+}
+
+.box {
+    padding: 20px;
+    font-size: 1.5rem;
+}
+
+h1 {
+    margin: 20px 0;
+    padding: 0;
+}
+
+a {
+    text-decoration: none;
+    text-transform: uppercase;
+    color: rgb(50, 0, 249);
+}
